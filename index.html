@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -5,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Portfolio - Diva Sinha</title>
 <link rel="icon" type="image/svg+xml" href="blue-star.svg">
+
 <style>
 a {
     display: block;
@@ -14,36 +16,49 @@ a {
     padding: 10px;
     border-radius: 8px;
 }
-a:hover { color:#a1bae3;background-color: #5b78a5; }
-main {margin-left: 210px;}
-nav {min-height: 100vh;}
+
+a:hover {
+    color: #a1bae3;
+    background-color: #5b78a5;
+}
+
+main {
+    margin-left: 210px;
+}
+
+nav {
+    min-height: 100vh;
+}
+
 .home {
-      min-height: 100vh;
+    min-height: 100vh;
     padding: 40px;
-    text-align:center;
+    text-align: center;
     border-radius: 20px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-background-image: 
-    linear-gradient(
-        rgba(161, 186, 227, 0.65),
-        rgba(161, 186, 227, 0.65)
-    ),
-    url("blue-background.png");
-
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
+    background-image:
+        linear-gradient(
+            rgba(161, 186, 227, 0.65),
+            rgba(161, 186, 227, 0.65)
+        ),
+        url("blue-background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
+
 .home h2 {
     font-size: 55px;
     margin-bottom: 10px;
 }
+
 .home p {
     font-size: 18px;
     line-height: 1.6;
 }
+
 .skill-container {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -63,6 +78,7 @@ background-repeat: no-repeat;
     transform: translateY(-5px);
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
 }
+
 .skill-toggle {
     background: none;
     border: none;
@@ -85,19 +101,18 @@ background-repeat: no-repeat;
     max-height: 500px;
     opacity: 1;
 }
+
 .skill-card .arrow,
 .project-card .arrow {
     display: inline-block;
     transition: transform 0.3s ease;
 }
 
-.skill-card.open .arrow {
-    transform: rotate(180deg);
-}
-
+.skill-card.open .arrow,
 .project-card.open .arrow {
     transform: rotate(180deg);
 }
+
 .project-card {
     background-color: #dce8f8;
     color: #354f78;
@@ -105,8 +120,9 @@ background-repeat: no-repeat;
     border-radius: 15px;
     margin: 20px 0;
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+
 .project-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
@@ -115,6 +131,7 @@ transition: transform 0.2s ease, box-shadow 0.2s ease;
 .project-card h3 {
     margin-top: 0;
 }
+
 .project-toggle {
     background: none;
     border: none;
@@ -126,6 +143,7 @@ transition: transform 0.2s ease, box-shadow 0.2s ease;
     width: 100%;
     text-align: left;
 }
+
 .project-details {
     max-height: 0;
     overflow: hidden;
@@ -146,13 +164,13 @@ transition: transform 0.2s ease, box-shadow 0.2s ease;
     margin: 4px;
     font-size: 14px;
 }
+
 a.active {
     background-color: #5b78a5;
     color: #a1bae3;
 }
 
 @media (max-width: 768px) {
-
     nav {
         position: sticky !important;
         top: 0;
@@ -194,64 +212,94 @@ a.active {
     .home h2 {
         font-size: 38px;
     }
-
 }
 </style>
 </head>
-<body style= "font-family: Cursive, Brush Script MT; background-color: #a1bae3; color: #fcfdff;">
-<nav style= "background-color:#446191; width:160px; padding:20px; position: fixed; top: 0; left: 0;border-radius: 15px;" >
-<div class="sidebar-header">
-    <h2 style= "text-align: center;">✦ D.S. ✦</h2>
-    <p style= "text-align: center;">MY PORTFOLIO</p>
-</div>
-<hr>
-<a href="#home"> Home </a>
 
+<body style="font-family: Cursive, Brush Script MT; background-color: #a1bae3; color: #fcfdff;">
+
+<nav style="background-color:#446191; width:160px; padding:20px; position:fixed; top:0; left:0; border-radius:15px;">
+
+<div class="sidebar-header">
+    <h2 style="text-align:center;">✦ D.S. ✦</h2>
+    <p style="text-align:center;">MY PORTFOLIO</p>
+</div>
+
+<hr>
+
+<a href="#home">Home</a>
 <br>
-<a href="#about"> About </a>
+<a href="#about">About</a>
 <br>
-<a href="#projects"> Projects </a>
+<a href="#projects">Projects</a>
 <br>
-<a href="#skills"> Skills </a>
+<a href="#skills">Skills</a>
 <br>
-<a href="#contact"> Contact </a>
+<a href="#achievements">Achievements</a>
+<br>
+<a href="#contact">Contact</a>
 
 </nav>
 
 <main>
-<h1 style= "text-align:center"> My Professional Portfolio </h1>
+
+<h1 style="text-align:center;">My Professional Portfolio</h1>
 <hr>
+
 <section id="home" class="home">
-    <p style= "font-size: 20px">WELCOME TO MY PORTFOLIO!</p>
-    <h2>Hello, I'm Diva.</h2>
+    <p style="font-size:20px;">WELCOME TO MY PORTFOLIO!</p>
+    <h2>Diva Sinha</h2>
     <h3>Student • Aspiring Creator</h3>
     <p>
         Exploring technology, creativity,
         and the possibilities of the digital world.
     </p>
 </section>
-<hr>
-<section id= "about"> 
-<h2> About Me </h2>
-<p> Hi! My name is Diva Sinha, and I'm currently a freshman studying at Academies @ Englewood, in the Information Systems Academy. I aspire to learn and develop skills that will help me in my future career as an I.T. professional.</p>
-<p> My interest in technology began through exploring coding and learning about hacking. This curiosity eventually developed into a deeper interest in computer science, particularly artificial intelligence and cybersecurity. As of now I hope to become a cybersecurity professional, or, in cooler words, an "Ethical Hacker."</p>
-<p> Outside of academics, I love swimming (in summers), reading books, especially thriller and fantasy novels, and playing the piano. 
 
 <hr>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+Hi! My name is Diva Sinha, and I'm currently a freshman studying
+at Academies @ Englewood, in the Information Systems Academy.
+I aspire to learn and develop skills that will help me in my
+future career as an I.T. professional.
+</p>
+
+<p>
+My interest in technology began through exploring coding and
+learning about hacking. This curiosity eventually developed into
+a deeper interest in computer science, particularly artificial
+intelligence and cybersecurity. As of now I hope to become a
+cybersecurity professional, or, in cooler words, an "Ethical Hacker."
+</p>
+
+<p>
+Outside of academics, I love swimming (in summers), reading books,
+especially thriller and fantasy novels, and playing the piano.
+</p>
+
 </section>
+
+<hr>
+
 <section id="projects">
-<h2> Projects </h2>
+
+<h2>Projects</h2>
+
 <div class="project-card">
 
     <p>PROJECT 01 · FRESHMAN YEAR</p>
 
- <button class="project-toggle">
-    Personal Portfolio Website
-    <span class="arrow">▼</span>
-</button>
-    <p>
-        HTML • CSS
-    </p>
+    <button class="project-toggle">
+        Personal Portfolio Website
+        <span class="arrow">▼</span>
+    </button>
+
+    <p>HTML • CSS</p>
 
     <div class="project-details">
 
@@ -279,122 +327,295 @@ a.active {
 
     </div>
 </div>
+
 </section>
+
+<hr>
 
 <section id="skills">
-    <h2>My Skills</h2>
 
-    <div class="skill-container">
-       <div class="skill-card">
-  <button class="skill-toggle">
-    Web Development
-    <span class="arrow">▼</span>
-</button>
-    <p>HTML • CSS</p>
+<h2>My Skills</h2>
 
-    <div class="skill-details">
-        <p>Learning to build and style websites using HTML and CSS.</p>
-        <p>Currently developing my personal portfolio!</p>
+<div class="skill-container">
+
+    <div class="skill-card">
+
+        <button class="skill-toggle">
+            Web Development
+            <span class="arrow">▼</span>
+        </button>
+
+        <p>HTML • CSS</p>
+
+        <div class="skill-details">
+            <p>Learning to build and style websites using HTML and CSS.</p>
+            <p>Currently developing my personal portfolio!</p>
+        </div>
+
     </div>
+
+    <div class="skill-card">
+
+        <button class="skill-toggle">
+            Computer Hardware
+            <span class="arrow">▼</span>
+        </button>
+
+        <p>PC Disassembly • Reassembly</p>
+
+        <div class="skill-details">
+            <p>Learning about computer components and how they work together.</p>
+            <p>Gained practical experience with PC disassembly and reassembly.</p>
+        </div>
+
+    </div>
+
+    <div class="skill-card">
+
+        <button class="skill-toggle">
+            Cybersecurity
+            <span class="arrow">▼</span>
+        </button>
+
+        <p>Area of Interest</p>
+
+        <div class="skill-details">
+            <p>Exploring network security, digital protection, and ethical hacking.</p>
+            <p>Interested in learning how vulnerabilities are identified and secured.</p>
+        </div>
+
+    </div>
+
+    <div class="skill-card">
+
+        <button class="skill-toggle">
+            Artificial Intelligence
+            <span class="arrow">▼</span>
+        </button>
+
+        <p>Area of Interest</p>
+
+        <div class="skill-details">
+            <p>Exploring how artificial intelligence systems work and learn.</p>
+            <p>Interested in machine learning and the future of AI technology.</p>
+        </div>
+
+    </div>
+
 </div>
 
-       <div class="skill-card">
-    <button class="skill-toggle">
-        Computer Hardware 
- <span class="arrow">▼</span>
-    </button>
-
-    <p>PC Disassembly • Reassembly</p>
-
-    <div class="skill-details">
-        <p>Learning about computer components and how they work together.</p>
-        <p>Gained practical experience with PC disassembly and reassembly.</p>
-    </div>
-</div>
-
-      <div class="skill-card">
-    <button class="skill-toggle">
-        Cybersecurity 
- <span class="arrow">▼</span>
-    </button>
-
-    <p>Area of Interest</p>
-
-    <div class="skill-details">
-        <p>Exploring network security, digital protection, and ethical hacking.</p>
-        <p>Interested in learning how vulnerabilities are identified and secured.</p>
-    </div>
-</div>
-<div class="skill-card">
-    <button class="skill-toggle">
-        Artificial Intelligence 
- <span class="arrow">▼</span>
-    </button>
-
-    <p>Area of Interest</p>
-
-    <div class="skill-details">
-        <p>Exploring how artificial intelligence systems work and learn.</p>
-        <p>Interested in machine learning and the future of AI technology.</p>
-    </div>
-</div>
-<hr>
 </section>
+
 <hr>
+
+<section id="achievements">
+
+<h2>Achievements & Recognition</h2>
+
+<div class="project-card">
+
+    <p>FEATURED ACHIEVEMENT · LEADERSHIP & PUBLICATION</p>
+
+    <button class="project-toggle">
+        Intermedia Literary Magazine
+        <span class="arrow">▼</span>
+    </button>
+
+    <p>Editor-in-Chief • CSPA Gold Crown Award</p>
+
+    <div class="project-details">
+
+        <p>
+            Served as Editor-in-Chief of my middle school's
+            award-winning literary magazine, Intermedia.
+        </p>
+
+        <hr>
+
+        <h4>Responsibilities</h4>
+
+        <ul>
+            <li>Led editorial work and magazine production</li>
+            <li>Edited submissions and provided feedback</li>
+            <li>Contributed to magazine layout and design</li>
+        </ul>
+
+        <h4>Recognition</h4>
+
+        <p>
+            Intermedia received a Gold Crown Award from the
+            Columbia Scholastic Press Association (CSPA).
+        </p>
+
+    </div>
+
+</div>
+
+<div class="project-card">
+
+    <p>COMPUTING · COMPETITION</p>
+
+    <button class="project-toggle">
+        Bebras Computational Thinking Challenge
+        <span class="arrow">▼</span>
+    </button>
+
+    <p>Qualified for Regionals</p>
+
+    <div class="project-details">
+
+        <p>
+            Qualified for the regional stage of the Bebras
+            Computational Thinking Challenge, a competition
+            focused on computational thinking and problem-solving.
+        </p>
+
+    </div>
+
+</div>
+
+<div class="project-card">
+
+    <p>ACADEMIC PERFORMANCE</p>
+
+    <button class="project-toggle">
+        NJSLA Assessment
+        <span class="arrow">▼</span>
+    </button>
+
+    <p>ELA: 810 • Mathematics: 810</p>
+
+    <div class="project-details">
+
+        <p>
+            Achieved a score of 810 in both English Language Arts
+            and Mathematics on the New Jersey Student Learning
+            Assessments (NJSLA).
+        </p>
+
+    </div>
+
+</div>
+
+<div class="project-card">
+
+    <p>ACADEMIC RECOGNITION · 8TH GRADE</p>
+
+    <button class="project-toggle">
+        Honor Roll
+        <span class="arrow">▼</span>
+    </button>
+
+    <p>All Four Marking Periods</p>
+
+    <div class="project-details">
+
+        <p>
+            Earned Honor Roll recognition during all four
+            marking periods of 8th grade.
+        </p>
+
+    </div>
+
+</div>
+
+<div class="project-card">
+
+    <p>PERSONAL ACHIEVEMENT · 8TH GRADE</p>
+
+    <button class="project-toggle">
+        Perfect Attendance
+        <span class="arrow">▼</span>
+    </button>
+
+    <p>Full Academic Year</p>
+
+    <div class="project-details">
+
+        <p>
+            Maintained perfect attendance throughout 8th grade.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+<hr>
+
 <section id="contact">
-    <h2>Let's Connect!</h2>
 
-    <p>
-        I'm always eager to learn, explore new ideas,
-        and connect with others who share an interest
-        in technology.
-    </p>
+<h2>Let's Connect!</h2>
 
-    <p>
-        Thanks for taking the time to explore my portfolio!
-    </p>
 <p>
-<hr>
-    <h4> Email me: <h4>
-    <a href="mailto:divsin2055@epsd.org">divsin2055@epsd.org</a>
+I'm always eager to learn, explore new ideas,
+and connect with others who share an interest
+in technology.
 </p>
+
+<p>
+Thanks for taking the time to explore my portfolio!
+</p>
+
+<hr>
+
+<h4>Email me:</h4>
+<a href="mailto:divsin2055@epsd.org">divsin2055@epsd.org</a>
+
 <br>
 <br>
-<p style= "text-align: center;"> . . . </p>
+
+<p style="text-align:center;">. . .</p>
+
 </section>
+
 </main>
+
 <script>
+
 const headings = document.querySelectorAll("main section h2");
 const navLinks = document.querySelectorAll("nav a");
 
 function updateActiveLink() {
+
     let currentSection = "home";
 
     headings.forEach(heading => {
+
         const position = heading.getBoundingClientRect().top;
 
         if (position <= window.innerHeight) {
             currentSection = heading.parentElement.id;
         }
+
     });
 
     navLinks.forEach(link => {
+
         link.classList.remove("active");
 
         if (link.getAttribute("href") === "#" + currentSection) {
             link.classList.add("active");
         }
+
     });
+
 }
 
 window.addEventListener("scroll", updateActiveLink);
 window.addEventListener("resize", updateActiveLink);
 updateActiveLink();
+
+
 const skillCards = document.querySelectorAll(".skill-card");
+
 skillCards.forEach(card => {
+
     const button = card.querySelector(".skill-toggle");
 
     button.addEventListener("click", () => {
+
         const wasOpen = card.classList.contains("open");
 
         skillCards.forEach(otherCard => {
@@ -404,14 +625,20 @@ skillCards.forEach(card => {
         if (!wasOpen) {
             card.classList.add("open");
         }
+
     });
+
 });
+
+
 const projectCards = document.querySelectorAll(".project-card");
 
 projectCards.forEach(card => {
+
     const button = card.querySelector(".project-toggle");
 
     button.addEventListener("click", () => {
+
         const wasOpen = card.classList.contains("open");
 
         projectCards.forEach(otherCard => {
@@ -421,9 +648,12 @@ projectCards.forEach(card => {
         if (!wasOpen) {
             card.classList.add("open");
         }
+
     });
+
 });
+
 </script>
+
 </body>
 </html>
-
